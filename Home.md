@@ -1,1 +1,1 @@
-Welcome to the mintfolio wiki!
+Mintfolio 使用手册
